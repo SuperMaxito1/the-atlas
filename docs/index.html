@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Una biblioteca cultural de bolsillo. Artículos reales en cinco idiomas.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <title>The Atlas — lectura sin ruido</title>
+  <style>
+    :root{color-scheme:light;--ink:#131313;--mute:#626262;--rule:#d8d8d8;--paper:#fff;--soft:#f5f5f3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 Georgia,'Times New Roman',serif}
+    button,select,input{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #111;outline-offset:3px}
+    .page{max-width:1010px;padding:20px 21px 60px;margin:auto}.mast{text-align:center}.date{font:10px/1.4 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+    .brand{font-weight:500;line-height:1;font-size:clamp(3.55rem,9.5vw,7.1rem);letter-spacing:-.07em;margin:19px 0 7px}.subtitle{font-size:13px;font-style:italic;letter-spacing:.03em}
+    .hair{border-top:1px solid #111;border-bottom:1px solid #111;height:5px;margin:17px 0 13px}.topnav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+    .tab,.control{background:white;border:1px solid transparent;padding:8px 11px;font:12px system-ui,sans-serif;color:#414141}.tab[aria-pressed=true]{border-bottom-color:#111;color:#111;font-weight:700}
+    .tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px 0 12px}.tools select,.tools input{border:1px solid #bcbcbc;background:white;color:#111;border-radius:0;padding:9px 10px;font:12px system-ui,sans-serif;min-height:37px}.tools select{max-width:240px}.tools input{width:125px}
+    .tools button{background:#111;color:white;border:1px solid #111;min-height:37px;padding:8px 12px;font:12px system-ui,sans-serif}.summary{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #111;padding:0 0 9px;margin:2px 0 16px;font:11px system-ui,sans-serif;color:#555}.summary strong{color:#111}
+    .feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px}.story{min-width:0;border-bottom:1px solid var(--rule);padding:21px 0 26px}.story:first-child{grid-column:span 2}.story:first-child .headline{font-size:clamp(27px,4vw,40px)}.story:first-child .picture{aspect-ratio:16/8}
+    .meta{font:10px/1.6 system-ui,sans-serif;color:#666;letter-spacing:.07em;text-transform:uppercase}.headline{font-size:clamp(21px,2.4vw,28px);line-height:1.13;font-weight:500;letter-spacing:-.02em;margin:9px 0 11px}.headline a{color:inherit;text-decoration:none}.headline a:hover{text-decoration:underline;text-underline-offset:3px}.desc{font-size:14px;color:#444;margin:12px 0 0}.picture{width:100%;aspect-ratio:16/10;display:block;object-fit:cover;background:var(--soft);margin:14px 0 0}.actions{display:flex;gap:5px;flex-wrap:wrap;margin-top:16px}.actions button{padding:7px 10px;border:1px solid #b8b8b8;background:#fff;color:#111;font:11px system-ui,sans-serif}.actions button[aria-pressed=true]{background:#111;color:white;border-color:#111}
+    .empty{text-align:center;grid-column:1/-1;background:var(--soft);padding:44px 20px;margin-top:14px}.empty h2{font-size:26px;font-weight:400}.empty p{max-width:500px;margin:12px auto;font-size:14px}.empty a{color:#111}
+    footer{margin-top:42px;border-top:3px double #111;padding-top:20px;color:#666;font:11px/1.7 system-ui,sans-serif}
+    @media(max-width:670px){.page{padding:15px 16px 50px}.feed{grid-template-columns:1fr}.story:first-child{grid-column:span 1}.story:first-child .picture{aspect-ratio:16/10}.tools select{max-width:47%;flex:1}.tools input{width:100%;flex:1}.brand{margin-top:14px}.tab{padding:8px}.summary{align-items:flex-start}}
+  </style>
+</head>
+<body>
+<div class="page">
+  <header class="mast">
+    <div id="today" class="date"></div>
+    <h1 class="brand">THE ATLAS</h1>
+    <div class="subtitle">Una biblioteca cultural de bolsillo, sin ruido.</div>
+    <div class="hair"></div>
+  </header>
+  <nav class="topnav" aria-label="Secciones">
+    <button class="tab" data-view="unread" aria-pressed="true">Para leer</button>
+    <button class="tab" data-view="saved" aria-pressed="false">Guardados</button>
+    <button class="tab" data-view="all" aria-pressed="false">Archivo</button>
+    <button class="tab" data-view="read" aria-pressed="false">Leídos</button>
+  </nav>
+  <section class="tools" aria-label="Filtros">
+    <select id="language" aria-label="Idioma"><option value="">Todos los idiomas</option><option value="EN">English</option><option value="FR">Français</option><option value="ES">Español</option><option value="CA">Català</option><option value="IT">Italiano</option></select>
+    <select id="topic" aria-label="Tema"><option value="">Todos los temas</option></select>
+    <input id="search" type="search" placeholder="Buscar artículos" aria-label="Buscar artículos">
+    <button id="refresh" type="button">Actualizar</button>
+  </section>
+  <div class="summary"><span id="count" aria-live="polite">Cargando artículos…</span><span id="updated"></span></div>
+  <main class="feed" id="feed" aria-live="polite"></main>
+  <footer>THE ATLAS · ARTÍCULOS ORIGINALES · SIN PUBLICIDAD NI NOTICIAS POLÍTICAS INTENCIONADAS. Las imágenes y los extractos proceden de las fuentes enlazadas; los textos completos se leen en sus webs. Algunas fuentes pueden requerir suscripción. Los marcadores se guardan en este dispositivo.</footer>
+</div>
+<script>
+'use strict';
+const TOPICS=['Historia','Historia del arte','Historia económica','Arquitectura','Urbanismo','Cartografía','Economía y empresas','Coches','Barcos','Tecnología y robótica','Ciencia','Relojería','Artes decorativas'];
+const LANG={EN:'English',FR:'Français',ES:'Español',CA:'Català',IT:'Italiano'};
+const $=id=>document.getElementById(id);
+for(const name of TOPICS){const option=document.createElement('option');option.value=name;option.textContent=name;$('topic').append(option)}
+$('today').textContent=new Intl.DateTimeFormat('es-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
+let articles=[],view='unread',status=null,show=40;
+let marks={};try{marks=JSON.parse(localStorage.getItem('atlas-marks')||'{}')}catch(e){marks={}}
+function persist(){try{localStorage.setItem('atlas-marks',JSON.stringify(marks))}catch(e){}}
+function linkSafe(url){try{let u=new URL(url);return /^(https?:)$/.test(u.protocol)?u.href:null}catch{return null}}
+function node(tag,cls,text){let e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+function getMark(id){return marks[id]||{}}
+function articleCard(item,index){
+  const card=node('article','story');const meta=node('div','meta',`${item.topic||'Cultura'} · ${LANG[item.language]||item.language||''} · ${item.source||''}`);card.append(meta);
+  const heading=node('h2','headline');const title=node('a','',item.title||'Sin título');title.href=linkSafe(item.url)||'#';title.rel='noopener noreferrer';title.target='_blank';heading.append(title);card.append(heading);
+  if(item.image&&linkSafe(item.image)){let img=node('img','picture');img.src=item.image;img.alt='Ilustración del artículo original';img.loading=index<3?'eager':'lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();card.append(img)}
+  if(item.description)card.append(node('p','desc',item.description));
+  const controls=node('div','actions');const saved=!!getMark(item.url).saved,read=!!getMark(item.url).read;
+  for(const [key,label,yes] of [['saved','☆ Guardar','★ Guardado'],['read','✓ Marcar leído','↶ Marcar sin leer']]){
+    const pressed=key==='saved'?saved:read;
+    const b=node('button','',pressed?yes:label);b.type='button';b.setAttribute('aria-pressed',String(pressed));b.addEventListener('click',()=>{marks[item.url]={...getMark(item.url),[key]:!pressed};persist();render()});controls.append(b)
+  }
+  card.append(controls);return card;
+}
+function render(){
+  let filtered=articles.filter(a=>{
+    const m=getMark(a.url);
+    if(view==='unread'&&m.read)return false;
+    if(view==='saved'&&!m.saved)return false;
+    if(view==='read'&&!m.read)return false;
+    if($('language').value&&a.language!==$('language').value)return false;
+    if($('topic').value&&a.topic!==$('topic').value)return false;
+    const q=$('search').value.toLocaleLowerCase().trim();if(q&&!`${a.title} ${a.description} ${a.source} ${a.topic}`.toLocaleLowerCase().includes(q))return false;
+    return true;
+  });
+  $('feed').replaceChildren();const pending=articles.filter(a=>!getMark(a.url).read).length;
+  $('count').textContent=`${pending} pendientes · ${filtered.length} en esta sección`;
+  if(status?.last_run){const date=new Date(status.last_run);$('updated').textContent=`Revisado: ${date.toLocaleDateString('es-ES',{day:'numeric',month:'short'})}`;}
+  if(!filtered.length){const empty=node('section','empty');empty.append(node('h2','',articles.length?'Nada por aquí todavía.':'Tu biblioteca está preparándose.'));empty.append(node('p','',articles.length?'Prueba otro filtro o vuelve al archivo.':'El catálogo se completará después de ejecutar la primera recopilación en GitHub Actions. No se mostrarán artículos inventados.'));$('feed').append(empty);return}
+  filtered.slice(0,show).forEach((a,i)=>$('feed').append(articleCard(a,i)));
+  if(filtered.length>show){const more=node('button','control','Cargar más artículos');more.style.gridColumn='1/-1';more.style.border='1px solid #777';more.addEventListener('click',()=>{show+=40;render()});$('feed').append(more)}
+}
+async function load(){
+ $('refresh').disabled=true;$('refresh').textContent='Cargando…';
+ try{
+   const [r,s]=await Promise.all([fetch('./articles.json',{cache:'no-store'}),fetch('./status.json',{cache:'no-store'})]);
+   if(!r.ok)throw Error('No se pudo abrir articles.json');
+   const data=await r.json();if(!Array.isArray(data))throw Error('Formato de artículos no válido');
+   articles=data.filter(a=>a&&linkSafe(a.url)&&a.title).sort((a,b)=>(b.published||'').localeCompare(a.published||''));
+   if(s.ok)status=await s.json();render();
+ }catch(e){$('count').textContent='Sin conexión: intentando usar artículos guardados';render();}
+ finally{$('refresh').disabled=false;$('refresh').textContent='Actualizar'}
+}
+for(const btn of document.querySelectorAll('[data-view]'))btn.addEventListener('click',()=>{view=btn.dataset.view;show=40;for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',String(b===btn));render()});
+for(const id of ['language','topic','search'])$(id).addEventListener(id==='search'?'input':'change',()=>{show=40;render()});
+$('refresh').addEventListener('click',load);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
+load();
+</script>
+</body>
+</html>

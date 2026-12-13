@@ -51,7 +51,9 @@
 </div>
 <script>
 'use strict';
-const TOPICS=['Historia','Historia del arte','Historia económica','Arquitectura','Urbanismo','Cartografía','Economía y empresas','Coches','Barcos','Tecnología y robótica','Ciencia','Relojería','Artes decorativas'];
+const TOPICS=['Historia','Historia económica','Historia del arte','Geografía','Geopolítica','Cartografía','Barcos','Arquitectura','Relojería'];
+const WEIGHTS=[25,15,14,10,9,8,7,11,1];
+function editorial(rows){const groups=TOPICS.map(t=>rows.filter(a=>a.topic===t));const out=[],used=WEIGHTS.map(()=>0);while(groups.some(g=>g.length)){let best=-1;for(let i=0;i<groups.length;i++)if(groups[i].length&&(best<0||used[i]/WEIGHTS[i]<used[best]/WEIGHTS[best]))best=i;out.push(groups[best].shift());used[best]++;}return out;}
 const LANG={EN:'English',FR:'Français',ES:'Español',CA:'Català',IT:'Italiano'};
 const $=id=>document.getElementById(id);
 for(const name of TOPICS){const option=document.createElement('option');option.value=name;option.textContent=name;$('topic').append(option)}
@@ -89,6 +91,7 @@ function render(){
   $('count').textContent=`${pending} pendientes · ${filtered.length} en esta sección`;
   if(status?.last_run){const date=new Date(status.last_run);$('updated').textContent=`Revisado: ${date.toLocaleDateString('es-ES',{day:'numeric',month:'short'})}`;}
   if(!filtered.length){const empty=node('section','empty');empty.append(node('h2','',articles.length?'Nada por aquí todavía.':'Tu biblioteca está preparándose.'));empty.append(node('p','',articles.length?'Prueba otro filtro o vuelve al archivo.':'El catálogo se completará después de ejecutar la primera recopilación en GitHub Actions. No se mostrarán artículos inventados.'));$('feed').append(empty);return}
+  if(view==='unread'&&!$('topic').value)filtered=editorial(filtered);
   filtered.slice(0,show).forEach((a,i)=>$('feed').append(articleCard(a,i)));
   if(filtered.length>show){const more=node('button','control','Cargar más artículos');more.style.gridColumn='1/-1';more.style.border='1px solid #777';more.addEventListener('click',()=>{show+=40;render()});$('feed').append(more)}
 }

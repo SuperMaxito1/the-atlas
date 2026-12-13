@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o The_Atlas_GitHub_Gratis.zip
+          unzip -o The_Atlas_GitHub_Gratis.zip -x '.github/workflows/*'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add .

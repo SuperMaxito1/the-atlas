@@ -36,24 +36,6 @@
     "https://www.hodinkee.com/feed"
   ],
   [
-    "Hemmings",
-    "EN",
-    "Coches",
-    "https://www.hemmings.com/stories/feed/"
-  ],
-  [
-    "Yachting World",
-    "EN",
-    "Barcos",
-    "https://www.yachtingworld.com/feed"
-  ],
-  [
-    "IEEE Spectrum",
-    "EN",
-    "Tecnología y robótica",
-    "https://spectrum.ieee.org/feeds/feed.rss"
-  ],
-  [
     "Economic History Society",
     "EN",
     "Historia económica",
@@ -72,34 +54,10 @@
     "https://www.latribunedelart.com/spip.php?page=backend"
   ],
   [
-    "Le Blog Auto",
-    "FR",
-    "Coches",
-    "https://www.leblogauto.com/feed/"
-  ],
-  [
-    "Bateaux.com",
-    "FR",
-    "Barcos",
-    "https://www.bateaux.com/rss"
-  ],
-  [
     "Historia National Geographic",
     "ES",
     "Historia",
     "https://historia.nationalgeographic.com.es/rss"
-  ],
-  [
-    "Xataka Ciencia",
-    "ES",
-    "Ciencia",
-    "https://www.xatakaciencia.com/index.xml"
-  ],
-  [
-    "Motorpasión",
-    "ES",
-    "Coches",
-    "https://www.motorpasion.com/index.xml"
   ],
   [
     "Museu Nacional d’Art de Catalunya",
@@ -116,14 +74,8 @@
   [
     "Núvol",
     "CA",
-    "Artes decorativas",
+    "Historia del arte",
     "https://www.nuvol.com/feed"
-  ],
-  [
-    "Focus",
-    "IT",
-    "Ciencia",
-    "https://www.focus.it/rss"
   ],
   [
     "Finestre sull’Arte",
@@ -188,13 +140,13 @@
   [
     "Victoria and Albert Museum",
     "EN",
-    "Artes decorativas",
+    "Historia del arte",
     "https://www.vam.ac.uk/blog/feed"
   ],
   [
     "Cooper Hewitt",
     "EN",
-    "Artes decorativas",
+    "Historia del arte",
     "https://www.cooperhewitt.org/feed/"
   ],
   [
@@ -212,7 +164,7 @@
   [
     "Strong Towns",
     "EN",
-    "Urbanismo",
+    "Arquitectura",
     "https://www.strongtowns.org/journal?format=rss"
   ],
   [
@@ -224,7 +176,7 @@
   [
     "Geography Realm",
     "EN",
-    "Cartografía",
+    "Geografía",
     "https://www.geographyrealm.com/feed/"
   ],
   [
@@ -234,76 +186,16 @@
     "https://ehs.org.uk/category/the-long-run/feed/"
   ],
   [
-    "Our World in Data",
-    "EN",
-    "Economía y empresas",
-    "https://ourworldindata.org/atom.xml"
-  ],
-  [
-    "Marginal Revolution",
-    "EN",
-    "Economía y empresas",
-    "https://marginalrevolution.com/feed"
-  ],
-  [
-    "Silodrome",
-    "EN",
-    "Coches",
-    "https://silodrome.com/feed/"
-  ],
-  [
-    "Petrolicious",
-    "EN",
-    "Coches",
-    "https://petrolicious.com/feed"
-  ],
-  [
     "Classic Boat",
     "EN",
     "Barcos",
     "https://www.classicboat.co.uk/feed/"
   ],
   [
-    "Sailing Today",
-    "EN",
-    "Barcos",
-    "https://www.sailingtoday.co.uk/feed/"
-  ],
-  [
     "Naval Historical Foundation",
     "EN",
     "Barcos",
     "https://navyhistory.org/feed/"
-  ],
-  [
-    "The Robot Report",
-    "EN",
-    "Tecnología y robótica",
-    "https://www.therobotreport.com/feed/"
-  ],
-  [
-    "Quanta Magazine",
-    "EN",
-    "Ciencia",
-    "https://www.quantamagazine.org/feed/"
-  ],
-  [
-    "NASA Earth Observatory",
-    "EN",
-    "Ciencia",
-    "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss"
-  ],
-  [
-    "Monochrome Watches",
-    "EN",
-    "Relojería",
-    "https://monochrome-watches.com/feed/"
-  ],
-  [
-    "Worn & Wound",
-    "EN",
-    "Relojería",
-    "https://wornandwound.com/feed/"
   ],
   [
     "Actuel Moyen Âge",
@@ -372,51 +264,15 @@
     "https://histoirecompta.hypotheses.org/feed"
   ],
   [
-    "News d’Anciennes",
-    "FR",
-    "Coches",
-    "https://newsdanciennes.com/feed/"
-  ],
-  [
-    "Les Voitures",
-    "FR",
-    "Coches",
-    "https://lesvoitures.fr/feed/"
-  ],
-  [
     "Chasse-Marée",
     "FR",
     "Barcos",
     "https://www.chasse-maree.com/feed/"
   ],
   [
-    "Voiles et Voiliers",
-    "FR",
-    "Barcos",
-    "https://voilesetvoiliers.ouest-france.fr/rss/"
-  ],
-  [
-    "Techniques de l’Ingénieur",
-    "FR",
-    "Tecnología y robótica",
-    "https://www.techniques-ingenieur.fr/actualite/feed/"
-  ],
-  [
-    "Pour la Science",
-    "FR",
-    "Ciencia",
-    "https://www.pourlascience.fr/rss"
-  ],
-  [
-    "Le Petit Poussoir",
-    "FR",
-    "Relojería",
-    "https://lepetitpoussoir.fr/feed/"
-  ],
-  [
     "Journal du Design",
     "FR",
-    "Artes decorativas",
+    "Historia del arte",
     "https://www.journal-du-design.fr/feed/"
   ],
   [
@@ -464,7 +320,7 @@
   [
     "Paisaje Transversal",
     "ES",
-    "Urbanismo",
+    "Arquitectura",
     "https://paisajetransversal.org/feed/"
   ],
   [
@@ -486,57 +342,9 @@
     "https://nadaesgratis.es/feed"
   ],
   [
-    "Economía en la UAM",
-    "ES",
-    "Economía y empresas",
-    "https://economiaenlauam.es/feed/"
-  ],
-  [
-    "Diariomotor",
-    "ES",
-    "Coches",
-    "https://www.diariomotor.com/feed/"
-  ],
-  [
-    "La Escudería",
-    "ES",
-    "Coches",
-    "https://www.escuderia.com/feed/"
-  ],
-  [
-    "Náutica y Yates",
-    "ES",
-    "Barcos",
-    "https://nauticayyates.com/feed/"
-  ],
-  [
-    "Panorama Náutico",
-    "ES",
-    "Barcos",
-    "https://www.panoramanautico.com/feed/"
-  ],
-  [
-    "Agencia SINC",
-    "ES",
-    "Ciencia",
-    "https://www.agenciasinc.es/rss/feed"
-  ],
-  [
-    "Cuaderno de Cultura Científica",
-    "ES",
-    "Ciencia",
-    "https://culturacientifica.com/feed/"
-  ],
-  [
-    "Watch Test",
-    "ES",
-    "Relojería",
-    "https://watch-test.com/feed/"
-  ],
-  [
     "Experimenta",
     "ES",
-    "Artes decorativas",
+    "Historia del arte",
     "https://www.experimenta.es/feed/"
   ],
   [
@@ -578,7 +386,7 @@
   [
     "Territori",
     "CA",
-    "Urbanismo",
+    "Arquitectura",
     "https://territori.scot.cat/feed/"
   ],
   [
@@ -594,33 +402,15 @@
     "https://mnactec.cat/blog/feed/"
   ],
   [
-    "Fulls d’Enginyeria",
-    "CA",
-    "Economía y empresas",
-    "https://www.fullsdenginyeria.cat/rss.xml"
-  ],
-  [
     "Museu Marítim de Barcelona",
     "CA",
     "Barcos",
     "https://www.mmb.cat/feed/"
   ],
   [
-    "Mètode",
-    "CA",
-    "Ciencia",
-    "https://metode.cat/feed"
-  ],
-  [
-    "Recerca en Acció",
-    "CA",
-    "Ciencia",
-    "https://www.recercaenaccio.cat/feed/"
-  ],
-  [
     "Disseny Hub Barcelona",
     "CA",
-    "Artes decorativas",
+    "Historia del arte",
     "https://www.dissenyhub.barcelona/ca/rss.xml"
   ],
   [
@@ -662,55 +452,19 @@
   [
     "Urbanfile",
     "IT",
-    "Urbanismo",
+    "Arquitectura",
     "https://blog.urbanfile.org/feed/"
   ],
   [
     "GeoPop",
     "IT",
-    "Cartografía",
+    "Geografía",
     "https://www.geopop.it/feed/"
-  ],
-  [
-    "Ruoteclassiche",
-    "IT",
-    "Coches",
-    "https://ruoteclassiche.quattroruote.it/feed/"
-  ],
-  [
-    "Motor1 Italia",
-    "IT",
-    "Coches",
-    "https://it.motor1.com/rss/news/all/"
-  ],
-  [
-    "Giornale della Vela",
-    "IT",
-    "Barcos",
-    "https://www.giornaledellavela.com/feed/"
-  ],
-  [
-    "Barche Magazine",
-    "IT",
-    "Barcos",
-    "https://www.barchemagazine.com/feed/"
-  ],
-  [
-    "Scienza in rete",
-    "IT",
-    "Ciencia",
-    "https://www.scienzainrete.it/rss.xml"
-  ],
-  [
-    "Orologi e Passioni",
-    "IT",
-    "Relojería",
-    "https://www.orologiepassioni.it/feed/"
   ],
   [
     "Design Italia",
     "IT",
-    "Artes decorativas",
+    "Historia del arte",
     "https://designitalia.com/feed/"
   ],
   [
@@ -818,13 +572,13 @@
   [
     "The Urbanist",
     "EN",
-    "Urbanismo",
+    "Arquitectura",
     "https://theurbanist.org/feed/"
   ],
   [
     "Human Transit",
     "EN",
-    "Urbanismo",
+    "Arquitectura",
     "https://humantransit.org/feed"
   ],
   [
@@ -858,60 +612,6 @@
     "https://cambridge.org/core/rss/product/id/JEH"
   ],
   [
-    "Conversable Economist",
-    "EN",
-    "Economía y empresas",
-    "https://conversableeconomist.com/feed/"
-  ],
-  [
-    "Aswath Damodaran",
-    "EN",
-    "Economía y empresas",
-    "https://aswathdamodaran.blogspot.com/feeds/posts/default"
-  ],
-  [
-    "Federal Reserve History",
-    "EN",
-    "Economía y empresas",
-    "https://federalreservehistory.org/rss"
-  ],
-  [
-    "Hagerty Media",
-    "EN",
-    "Coches",
-    "https://hagerty.com/media/feed/"
-  ],
-  [
-    "The Autopian",
-    "EN",
-    "Coches",
-    "https://theautopian.com/feed/"
-  ],
-  [
-    "Speedhunters",
-    "EN",
-    "Coches",
-    "https://speedhunters.com/feed/"
-  ],
-  [
-    "Car Design News",
-    "EN",
-    "Coches",
-    "https://cardesignnews.com/rss"
-  ],
-  [
-    "Sail Magazine",
-    "EN",
-    "Barcos",
-    "https://sailmagazine.com/feed"
-  ],
-  [
-    "Practical Boat Owner",
-    "EN",
-    "Barcos",
-    "https://pbo.co.uk/feed"
-  ],
-  [
     "Off Center Harbor",
     "EN",
     "Barcos",
@@ -924,117 +624,33 @@
     "https://woodenboat.com/rss.xml"
   ],
   [
-    "gCaptain",
-    "EN",
-    "Barcos",
-    "https://gcaptain.com/feed/"
-  ],
-  [
-    "Hackaday",
-    "EN",
-    "Tecnología y robótica",
-    "https://hackaday.com/feed/"
-  ],
-  [
-    "Engineering.com",
-    "EN",
-    "Tecnología y robótica",
-    "https://engineering.com/feed/"
-  ],
-  [
-    "Robohub",
-    "EN",
-    "Tecnología y robótica",
-    "https://robohub.org/feed/"
-  ],
-  [
-    "MIT News Mechanical Engineering",
-    "EN",
-    "Tecnología y robótica",
-    "https://news.mit.edu/rss/topic/mechanical-engineering"
-  ],
-  [
-    "Physics World",
-    "EN",
-    "Ciencia",
-    "https://physicsworld.com/feed/"
-  ],
-  [
-    "Astronomy Magazine",
-    "EN",
-    "Ciencia",
-    "https://astronomy.com/feed/"
-  ],
-  [
-    "Universe Today",
-    "EN",
-    "Ciencia",
-    "https://universetoday.com/feed/"
-  ],
-  [
-    "Knowable Magazine",
-    "EN",
-    "Ciencia",
-    "https://knowablemagazine.org/rss"
-  ],
-  [
-    "Science Museum Blog",
-    "EN",
-    "Ciencia",
-    "https://blog.sciencemuseum.org.uk/feed/"
-  ],
-  [
-    "Science Museum Group",
-    "EN",
-    "Ciencia",
-    "https://blog.sciencemuseumgroup.org.uk/feed/"
-  ],
-  [
-    "Fratello",
-    "EN",
-    "Relojería",
-    "https://fratellowatches.com/feed/"
-  ],
-  [
     "A Collected Man",
     "EN",
     "Relojería",
     "https://acollectedman.com/blogs/journal.atom"
   ],
   [
-    "SJX Watches",
-    "EN",
-    "Relojería",
-    "https://watchesbysjx.com/feed"
-  ],
-  [
-    "Revolution Watch",
-    "EN",
-    "Relojería",
-    "https://revolutionwatch.com/feed/"
-  ],
-  [
     "Design Milk",
     "EN",
-    "Artes decorativas",
+    "Historia del arte",
     "https://design-milk.com/feed/"
   ],
   [
     "Core77",
     "EN",
-    "Artes decorativas",
+    "Historia del arte",
     "https://core77.com/rss"
   ],
   [
     "The Decorative Arts Trust",
     "EN",
-    "Artes decorativas",
+    "Historia del arte",
     "https://decorativeartstrust.org/feed/"
   ],
   [
     "Journal of Antiques and Collectibles",
     "EN",
-    "Artes decorativas",
+    "Historia del arte",
     "https://journalofantiques.com/feed/"
   ],
   [
@@ -1118,7 +734,7 @@
   [
     "Métropolitiques",
     "FR",
-    "Urbanismo",
+    "Arquitectura",
     "https://metropolitiques.eu/spip.php?page=backend"
   ],
   [
@@ -1130,7 +746,7 @@
   [
     "Cybergeo",
     "FR",
-    "Cartografía",
+    "Geografía",
     "https://journals.openedition.org/cybergeo/backend?format=rssarticles"
   ],
   [
@@ -1158,87 +774,21 @@
     "https://journals.openedition.org/regulation/backend?format=rssarticles"
   ],
   [
-    "Automobile ancienne",
-    "FR",
-    "Coches",
-    "https://lautomobileancienne.com/feed/"
-  ],
-  [
-    "Boîtier Rouge",
-    "FR",
-    "Coches",
-    "https://boitierrouge.com/feed/"
-  ],
-  [
-    "Rétro Passion Automobiles",
-    "FR",
-    "Coches",
-    "https://retropassionautomobiles.fr/feed/"
-  ],
-  [
-    "Mer et Marine",
-    "FR",
-    "Barcos",
-    "https://meretmarine.com/fr/rss.xml"
-  ],
-  [
     "Musée national de la Marine",
     "FR",
     "Barcos",
     "https://musee-marine.fr/rss.xml"
   ],
   [
-    "Science étonnante",
-    "FR",
-    "Ciencia",
-    "https://scienceetonnante.com/feed/"
-  ],
-  [
-    "Futura Sciences",
-    "FR",
-    "Ciencia",
-    "https://futura-sciences.com/rss/actualites.xml"
-  ],
-  [
-    "The Conversation Science France",
-    "FR",
-    "Ciencia",
-    "https://theconversation.com/fr/science/articles.atom"
-  ],
-  [
-    "Robot Magazine",
-    "FR",
-    "Tecnología y robótica",
-    "https://robot-magazine.fr/feed/"
-  ],
-  [
-    "Interstices INRIA",
-    "FR",
-    "Tecnología y robótica",
-    "https://interstices.info/feed/"
-  ],
-  [
-    "Les Rhabilleurs",
-    "FR",
-    "Relojería",
-    "https://lesrhabilleurs.com/feed/"
-  ],
-  [
-    "Moonphase",
-    "FR",
-    "Relojería",
-    "https://moonphase.fr/feed/"
-  ],
-  [
     "Design fax",
     "FR",
-    "Artes decorativas",
+    "Historia del arte",
     "https://design-fax.fr/feed/"
   ],
   [
     "Culture et Musées",
     "FR",
-    "Artes decorativas",
+    "Historia del arte",
     "https://journals.openedition.org/culturemusees/backend?format=rssarticles"
   ],
   [
@@ -1316,13 +866,13 @@
   [
     "La Ciudad Viva",
     "ES",
-    "Urbanismo",
+    "Arquitectura",
     "https://laciudadviva.org/feed/"
   ],
   [
     "Urban Networks",
     "ES",
-    "Urbanismo",
+    "Arquitectura",
     "https://urban-networks.blogspot.com/feeds/posts/default"
   ],
   [
@@ -1350,99 +900,15 @@
     "https://recyt.fecyt.es/index.php/IHE/gateway/plugin/WebFeedGatewayPlugin/rss2"
   ],
   [
-    "Blog Banco de España",
-    "ES",
-    "Economía y empresas",
-    "https://bde.es/wbe/es/rss/blog.xml"
-  ],
-  [
-    "Piel de Toro",
-    "ES",
-    "Coches",
-    "https://pieldetoro.net/feed/"
-  ],
-  [
-    "8000vueltas",
-    "ES",
-    "Coches",
-    "https://8000vueltas.com/feed/"
-  ],
-  [
-    "Motor16",
-    "ES",
-    "Coches",
-    "https://motor16.com/feed/"
-  ],
-  [
-    "Nautical News Today",
-    "ES",
-    "Barcos",
-    "https://nauticalnewstoday.com/feed/"
-  ],
-  [
-    "Revista General de Marina",
-    "ES",
-    "Barcos",
-    "https://armada.defensa.gob.es/rss.xml"
-  ],
-  [
-    "Navegar",
-    "ES",
-    "Barcos",
-    "https://navegar.com/feed/"
-  ],
-  [
-    "Naukas",
-    "ES",
-    "Ciencia",
-    "https://naukas.com/feed/"
-  ],
-  [
-    "Francis Naukas",
-    "ES",
-    "Ciencia",
-    "https://francis.naukas.com/feed/"
-  ],
-  [
-    "Astrobitácora",
-    "ES",
-    "Ciencia",
-    "https://astrobitacora.com/feed/"
-  ],
-  [
-    "Hablando de Ciencia",
-    "ES",
-    "Ciencia",
-    "https://hablandodeciencia.com/feed/"
-  ],
-  [
-    "Microsiervos",
-    "ES",
-    "Tecnología y robótica",
-    "https://microsiervos.com/index.xml"
-  ],
-  [
-    "Revista de Robots",
-    "ES",
-    "Tecnología y robótica",
-    "https://revistaderobots.com/feed/"
-  ],
-  [
-    "Horasyminutos",
-    "ES",
-    "Relojería",
-    "https://horasyminutos.com/feed/"
-  ],
-  [
     "Gràffica",
     "ES",
-    "Artes decorativas",
+    "Historia del arte",
     "https://graffica.info/feed/"
   ],
   [
     "Diario Design",
     "ES",
-    "Artes decorativas",
+    "Historia del arte",
     "https://diariodesign.com/feed/"
   ],
   [
@@ -1514,7 +980,7 @@
   [
     "Barcelona Metròpolis",
     "CA",
-    "Urbanismo",
+    "Arquitectura",
     "https://barcelona.cat/metropolis/ca/rss.xml"
   ],
   [
@@ -1536,18 +1002,6 @@
     "https://museudelferrocarril.org/feed/"
   ],
   [
-    "Via Empresa",
-    "CA",
-    "Economía y empresas",
-    "https://viaempresa.cat/rss"
-  ],
-  [
-    "Motor.cat",
-    "CA",
-    "Coches",
-    "https://motor.cat/feed/"
-  ],
-  [
     "Museu de la Pesca",
     "CA",
     "Barcos",
@@ -1560,33 +1014,9 @@
     "https://patrimonimaritim.blogspot.com/feeds/posts/default"
   ],
   [
-    "Divulcat",
-    "CA",
-    "Ciencia",
-    "https://enciclopedia.cat/divulcat/rss.xml"
-  ],
-  [
-    "Institut d’Estudis Catalans",
-    "CA",
-    "Ciencia",
-    "https://iec.cat/feed/"
-  ],
-  [
-    "Ciència Oberta",
-    "CA",
-    "Ciencia",
-    "https://cienciaoberta.cat/feed/"
-  ],
-  [
-    "Cercle Tecnològic",
-    "CA",
-    "Tecnología y robótica",
-    "https://cercletecnologic.cat/feed/"
-  ],
-  [
     "FAD",
     "CA",
-    "Artes decorativas",
+    "Historia del arte",
     "https://fad.cat/ca/rss.xml"
   ],
   [
@@ -1658,13 +1088,13 @@
   [
     "Urbanistica Informazioni",
     "IT",
-    "Urbanismo",
+    "Arquitectura",
     "https://urbanisticainformazioni.it/spip.php?page=backend"
   ],
   [
     "Rivista Geografica Italiana",
     "IT",
-    "Cartografía",
+    "Geografía",
     "https://rivistageograficaitaliana.it/feed/"
   ],
   [
@@ -1674,93 +1104,45 @@
     "https://siseweb.it/feed/"
   ],
   [
-    "Econopoly",
-    "IT",
-    "Economía y empresas",
-    "https://econopoly.ilsole24ore.com/feed/"
-  ],
-  [
-    "Auto Tecnica",
-    "IT",
-    "Coches",
-    "https://autotecnica.org/feed/"
-  ],
-  [
-    "Passione Auto Italiane",
-    "IT",
-    "Coches",
-    "https://passioneautoitaliane.com/feeds/posts/default"
-  ],
-  [
-    "Automobilismo",
-    "IT",
-    "Coches",
-    "https://automobilismo.it/rss"
-  ],
-  [
-    "Vela e Motore",
-    "IT",
-    "Barcos",
-    "https://velaemotore.it/rss"
-  ],
-  [
-    "Saily",
-    "IT",
-    "Barcos",
-    "https://saily.it/feed/"
-  ],
-  [
-    "Liguria Nautica",
-    "IT",
-    "Barcos",
-    "https://ligurianautica.com/feed/"
-  ],
-  [
-    "EduINAF",
-    "IT",
-    "Ciencia",
-    "https://edu.inaf.it/feed/"
-  ],
-  [
-    "OggiScienza",
-    "IT",
-    "Ciencia",
-    "https://oggiscienza.it/feed/"
-  ],
-  [
-    "Scientificast",
-    "IT",
-    "Ciencia",
-    "https://scientificast.it/feed/"
-  ],
-  [
-    "Robotica News",
-    "IT",
-    "Tecnología y robótica",
-    "https://roboticanews.it/feed/"
-  ],
-  [
-    "Watch Insanity",
-    "IT",
-    "Relojería",
-    "https://watchinsanity.it/feed/"
-  ],
-  [
-    "Orologi di Classe",
-    "IT",
-    "Relojería",
-    "https://orologidiclasse.com/feed/"
-  ],
-  [
     "Design Street",
     "IT",
-    "Artes decorativas",
+    "Historia del arte",
     "https://designstreet.it/feed/"
   ],
   [
     "Artribune Design",
     "IT",
-    "Artes decorativas",
+    "Historia del arte",
     "https://artribune.com/progettazione/design/feed/"
+  ],
+  [
+    "Geoconfluences",
+    "FR",
+    "Geografía",
+    "https://geoconfluences.ens-lyon.fr/RSS"
+  ],
+  [
+    "Geopolitical Futures",
+    "EN",
+    "Geopolítica",
+    "https://geopoliticalfutures.com/feed/"
+  ],
+  [
+    "Le Grand Continent",
+    "FR",
+    "Geopolítica",
+    "https://legrandcontinent.eu/fr/feed/"
+  ],
+  [
+    "El Orden Mundial",
+    "ES",
+    "Geopolítica",
+    "https://elordenmundial.com/feed/"
+  ],
+  [
+    "Geopolitica.info",
+    "IT",
+    "Geopolítica",
+    "https://www.geopolitica.info/feed/"
   ]
 ]

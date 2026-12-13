@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-13T09:01:05.484860Z",
-  "sources_configured": 294,
-  "sources_readable": 168,
-  "sources_failed": 126,
+  "last_run": "2026-12-13T09:11:17.832723Z",
+  "sources_configured": 191,
+  "sources_readable": 103,
+  "sources_failed": 88,
   "articles_total": 1800,
-  "new_found": 2288
+  "new_found": 432
 }
